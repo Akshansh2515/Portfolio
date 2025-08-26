@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshansh Mishra - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">Akshansh Mishra</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#highlights">Highlights</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- NEW HERO SECTION - REBUILT TO MATCH REFERENCE -->
+        <section id="hero">
+            <div class="hero-container">
+                <!-- Left Column -->
+                <div class="hero-left hidden">
+                    <p class="intro-title">INTRODUCTION</p>
+                    <h1>I'm Akshansh, a<br><span class="gradient-text">B.Tech CSE (AI) Student</span></h1>
+                    <p class="intro-paragraph">"I'm a B.Tech CSE (AI) student with expertise in Cloud/DevOps, Data Analytics, and Mobile App Development. With multiple patents and published research papers, I'm passionate about building scalable applications, AI-driven solutions, and innovative technologies that create real-world impact."</p>
+                    
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <h2>15+</h2>
+                            <p>TECHNOLOGIES<br>MASTERED</p>
+                        </div>
+                        <div class="stat-item">
+                            <h2>8+</h2>
+                            <p>PROJECTS<br>COMPLETED</p>
+                        </div>
+                        <div class="stat-item">
+                            <h2>5+</h2>
+                            <p>PAPERS & PATENTS<br>PUBLISHED</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column -->
+                <div class="hero-right hidden">
+                    <img src="D:\Portfolio\images\profile.jpg" alt="Akshansh Mishra" class="profile-pic">
+                </div>
+            </div>
+        </section>
+
+
+
+ <!-- About Section - CORRECTED STRUCTURE -->
+        <section id="about" class="content-section">
+            <div class="biography hidden">
+                <h2>Biography</h2>
+                <p>Currently pursuing my B.Tech in Computer Science (AI) at ABESIT, Ghaziabad, I've developed deep expertise across multiple technology domains including Cloud/DevOps, Data Analytics, and Mobile App Development. My journey began with a fascination for artificial intelligence and machine learning, which quickly expanded into practical applications across various technological landscapes.</p>
+                <p>Throughout my academic career, I've been actively involved in cutting-edge research, resulting in multiple published research papers and granted patents. My work spans from AI-powered mobile applications like MoodSync - an intelligent journaling app with on-device sentiment analysis - to IoT-enabled solutions for agricultural monitoring and smart home automation systems.</p>
+                <p>In the cloud computing space, I've architected and deployed scalable applications using AWS services including EC2, S3, ECS, RDS, and Lambda. My DevOps expertise includes implementing CI/CD pipelines with Jenkins, containerization with Docker, and infrastructure as code with Terraform. This hands-on experience has given me a comprehensive understanding of modern cloud-native development practices.</p>
+                <p>My passion lies at the intersection of artificial intelligence and practical application development. Whether it's building Flutter mobile apps with advanced AI capabilities, creating data visualization dashboards with Power BI and Streamlit, or developing machine learning models with TensorFlow and Scikit-learn, I'm driven by the potential to create technology that makes a meaningful impact on people's lives.</p>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="content-section hidden">
+            <h2>Education</h2>
+            <div class="card">
+                <h3>B.Tech CSE (Artificial Intelligence)</h3>
+                <p>ABESIT, Ghaziabad</p>
+                <p>Expected Graduation: 2021 - 2025</p>
+            </div>
+            <div class="card">
+                <h3>Class XII</h3>
+                <p>Dehradun Public School, Ghaziabad</p>
+                <p>86.6% - 2021</p>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="content-section hidden">
+            <h2>Work Experience</h2>
+            <div class="card">
+                <h3>Software Developer Intern</h3>
+                <p>Mangosorange Services Pvt. Ltd.</p>
+                <p class="date">Aug - Nov 2024</p>
+                <ul>
+                    <li>Deployed applications on AWS ECS with Terraform & VPC configuration</li>
+                    <li>Automated CI/CD pipelines with Jenkins for streamlined deployment</li>
+                    <li>Built Zomato clone using Flutter + Firebase + Google Maps integration</li>
+                    <li>Integrated Django backend for automated email services</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="content-section hidden">
+            <h2>Featured Projects</h2>
+            <div class="card">
+                <h3>AWS CI/CD Pipeline for Web App</h3>
+                <ul>
+                    <li>Engineered a fully automated pipeline to build, test, and deploy a web application.</li>
+                    <li>Utilized Jenkins for continuous integration, triggered by GitHub commits.</li>
+                    <li>Provisioned and managed cloud infrastructure using Terraform (IaC).</li>
+                    <li>Deployed static assets to AWS S3, served via EC2 for the backend.</li>
+                </ul>
+                <p class="tech"><strong>Technologies:</strong> AWS (EC2, S3, IAM), Jenkins, Terraform, GitHub</p>
+                <p class="date">2023</p>
+            </div>
+            <div class="card">
+                <h3>Dockerized Node.js Application Deployment</h3>
+                <ul>
+                    <li>Containerized a Node.js application using Docker for consistent, portable deployments.</li>
+                    <li>Orchestrated containers on AWS ECS for high availability and scalability.</li>
+                    <li>Configured an Application Load Balancer to distribute traffic across multiple instances.</li>
+                    <li>Implemented Auto Scaling policies to handle dynamic user loads efficiently.</li>
+                </ul>
+                <p class="tech"><strong>Technologies:</strong> Docker, AWS ECS, Application Load Balancer, Auto Scaling</p>
+                <p class="date">2023</p>
+            </div>
+            <div class="card">
+                <h3>Review Lens - Sentiment Analysis</h3>
+                <ul>
+                    <li>Developed an NLP tool to classify the sentiment of e-commerce reviews.</li>
+                    <li>Leveraged pre-trained Hugging Face models for high-accuracy sentiment prediction.</li>
+                    <li>Built an interactive and user-friendly dashboard for visualization with Streamlit.</li>
+                    <li>Enabled data-driven insights by analyzing thousands of customer reviews.</li>
+                </ul>
+                <p class="tech"><strong>Technologies:</strong> Python, Hugging Face, NLP (NLTK), Streamlit, Machine Learning</p>
+                <p class="date">2022</p>
+            </div>
+            <div class="card">
+                <h3>MoodSync - AI Journal</h3>
+                <ul>
+                    <li>Created a cross-platform mobile journaling app using Flutter.</li>
+                    <li>Performed real-time, on-device sentiment analysis with TensorFlow Lite for privacy.</li>
+                    <li>Used Firebase for secure user authentication and cloud data backup.</li>
+                    <li>Provided users with personalized insights and mood tracking visualizations.</li>
+                </ul>
+                <p class="tech"><strong>Technologies:</strong> Flutter, TensorFlow Lite, Firebase, State Management</p>
+                <p class="date">2022</p>
+            </div>
+            <div class="card">
+                <h3>VetConnect</h3>
+                <ul>
+                    <li>Built a mobile app to connect pet owners with nearby veterinary services and NGOs.</li>
+                    <li>Integrated Google Maps API for real-time, location-based searching and navigation.</li>
+                    <li>Used Firebase Real-time Database to ensure all service data was live and synchronized.</li>
+                    <li>Designed an intuitive UI/UX for quick access to critical information in emergencies.</li>
+                </ul>
+                <p class="tech"><strong>Technologies:</strong> Flutter, Firebase, Google Maps API, Real-time Database</p>
+                <p class="date">2022</p>
+            </div>
+        </section>
+        
+        <!-- Technical Competencies Section -->
+        <section id="competencies" class="content-section hidden">
+            <h2>Technical Competencies</h2>
+            <div class="competency-grid">
+                <div class="card">
+                    <h3>Languages</h3>
+                    <p>Python, SQL, Dart, C, JavaScript, HTML, CSS, JSON, YAML, Bash</p>
+                </div>
+                <div class="card">
+                    <h3>Coding Methodologies</h3>
+                    <p>Agile Development, Clean Code Practices, Test-Driven Development, Git Version Control, Code Review, Documentation Standards</p>
+                </div>
+                <div class="card">
+                    <h3>Project Management</h3>
+                    <p>GitHub Project Management, Kanban Boards, Team Collaboration, Technical Presentation Skills, Cross-functional Communication, Research Methodology</p>
+                </div>
+                <div class="card">
+                    <h3>Interests</h3>
+                    <p>Artificial Intelligence, Machine Learning, Cloud Computing, Mobile Development, Data Visualization, IoT Systems, DevOps, Research & Innovation</p>
+                </div>
+                 <div class="card">
+                    <h3>Cloud & DevOps</h3>
+                    <p>AWS (EC2, S3, ECS, RDS, IAM, Lambda, CloudWatch), Terraform, Jenkins, Docker, Linux</p>
+                </div>
+                <div class="card">
+                    <h3>Development Tools</h3>
+                    <p>Flutter, Firebase, TensorFlow, Scikit-learn, Power BI, Tableau, Streamlit, Google Maps API, NLTK, Hugging Face</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Highlights Section -->
+        <section id="highlights" class="content-section hidden">
+            <h2>Featured Highlights</h2>
+            <p class="section-subtitle">Here are some research papers, patents, projects, and achievements I'm proud of.</p>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <img src="D:\Portfolio\images\moodsync.jpeg" alt="MoodSync Project">
+                    <div class="highlight-content">
+                        <h4>Research Paper</h4>
+                        <h3>MoodSync: An AI-Powered Journal for Enhanced Emotional Well-Being</h3>
+                        <p>Published research on AI-driven sentiment analysis for mobile journaling applications, featuring on-device machine learning and personalized emotional insights.</p>
+                        <span class="date">2024</span>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img src="D:\Portfolio\images\soil  health.jpeg" alt="Soil Health Project">
+                    <div class="highlight-content">
+                        <h4>Research Paper</h4>
+                        <h3>AI and IoT Enabled Soil Health Monitoring System</h3>
+                        <p>Comprehensive research on integrating AI algorithms with IoT sensors for real-time soil health analysis and automated agricultural decision-making systems.</p>
+                        <span class="date">2024</span>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img src="D:\Portfolio\images\smart iron.jpeg" alt="Smart Iron Patent">
+                    <div class="highlight-content">
+                        <h4>Design Patent</h4>
+                        <h3>Smart Iron with Fabric Temperature Adjustment</h3>
+                        <p>Innovative design patent for intelligent fabric-sensing technology that automatically adjusts iron temperature based on material type detection.</p>
+                        <span class="date">2024</span>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img src="D:\Portfolio\images\Soil Restoration.jpeg" alt="Soil Restoration Project">
+                    <div class="highlight-content">
+                        <h4>Research Paper</h4>
+                        <h3>AI and IoT-Driven Soil Health Restoration</h3>
+                        <p>Upcoming research on advanced AI algorithms for environmental restoration using integrated IoT sensor networks and predictive analytics.</p>
+                        <span class="date">2025 (In Progress)</span>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img src="D:\Portfolio\images\Instrument Cluster Design.jpeg" alt="Instrument Cluster Patent">
+                    <div class="highlight-content">
+                        <h4>Patent</h4>
+                        <h3>Intelligent Integrated Connectivity Instrument Cluster for Two-Wheelers</h3>
+                        <p>Advanced patent for smart motorcycle dashboard systems with integrated connectivity and real-time vehicle diagnostics capabilities.</p>
+                        <span class="date">2023</span>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img src="D:\Portfolio\images\Cloud and Mobile Portfolio.jpeg" alt="Cloud and Mobile Portfolio">
+                    <div class="highlight-content">
+                        <h4>Featured Projects</h4>
+                        <h3>Cloud & Mobile Development Portfolio</h3>
+                        <p>Collection of projects including AWS CI/CD pipelines, Flutter mobile apps with AI integration, and data analytics dashboards with real-time visualization.</p>
+                        <span class="date">2022 - Present</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+             <!-- Contact & Footer -->
+    <footer id="contact" class="hidden">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                
+                <!-- CORRECTED EMAIL LINK (target="_blank" removed) -->
+                <p>Email: <a href="akshanshm325@gmail.com" target="_blank" rel="noopener noreferrer">akshanshm325@gmail.com</a></p>
+                
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/akshansh-mishra/" target="_blank" rel="noopener noreferrer">Akshansh Mishra</a></p>
+                <p>GitHub: <a href="https://github.com/Akshansh2515" target="_blank" rel="noopener noreferrer">Akshansh2515</a></p>
+                <p>Google Scholar: <a href="https://scholar.google.com/citations?user=eFbo9tEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Research Profile</a></p>
+            </div>
+            <div class="resume-section">
+                <h3>Resume</h3>
+                <p><a href="https://drive.google.com/file/d/15GZCwtni2Y12ehG5ptqQPBDA3_LIXqpw/view?usp=drive_link" class="btn-download" target="_blank" rel="noopener noreferrer">Download Resume</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Akshansh Mishra. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
